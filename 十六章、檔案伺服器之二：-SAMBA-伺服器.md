@@ -3,11 +3,9 @@
 sudo apt-get install samba
 ```
 
-* Samba檔案分享
+* Samba檔案分享  (事實上就是 CIFS )
 
-(事實上就是 CIFS )
-
-* smba 掛載
+* smba 掛載指令
 ```
 sudo mount -t cifs //<vpsa_ip_address>/<export_share> /mnt/<local_share>
 
@@ -15,7 +13,7 @@ mount -t cifs -o username=alex,passowrd=xxxx 裝置網址 /mnt
 smbmount -o username="smbuser",password="smbuser" //192.168.0.233/share /mnt/smb
 ```
 
-* 範例
+* smba 設定範例
 
 /etc/samba/smb.conf
 ```
