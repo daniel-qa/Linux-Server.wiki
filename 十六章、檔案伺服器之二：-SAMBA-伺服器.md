@@ -107,4 +107,4 @@ writable = yes
 ```
 \\192.168.1.19\share
 ```
-3.[SMB：檔案和印表機共用連接埠應該開啟](https://learn.microsoft.com/zh-tw/windows-server/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports)
+3. [SMB：檔案和印表機共用連接埠應該開啟](https://learn.microsoft.com/zh-tw/windows-server/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports)
