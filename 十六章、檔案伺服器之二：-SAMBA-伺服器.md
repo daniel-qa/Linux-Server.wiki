@@ -1,8 +1,3 @@
-* 安裝 Smba
-```
-sudo apt-get install samba
-```
-
 * Samba檔案分享  (事實上就是 CIFS )
 
 * samba 掛載指令
