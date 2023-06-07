@@ -5,7 +5,7 @@ sudo apt-get install samba
 
 * Samba檔案分享  (事實上就是 CIFS )
 
-* smba 掛載指令
+* samba 掛載指令
 ```
 sudo mount -t cifs //<vpsa_ip_address>/<export_share> /mnt/<local_share>
 
