@@ -103,7 +103,7 @@ writable = yes
 ***
 1. 要注意上層資料夾是否有足夠的權限
 
-2. Windows 上存取，直接在案總管（File Explorer）輸入分享資料夾位置, 再輸入登入帳密，
+2. Windows 上存取，直接在案總管（File Explorer）輸入分享資料夾位置, 再輸入登入帳密
 ```
 \\192.168.1.19\share
 ```
