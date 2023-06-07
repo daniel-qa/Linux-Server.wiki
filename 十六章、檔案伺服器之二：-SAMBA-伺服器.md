@@ -55,7 +55,10 @@ service smbd restart
 * 安裝
 ```
 #apt-get install samba
-新增Smbuser 使用者
+
+```
+* 新增Smbuser 使用者
+```
 # adduser smbuser --shell /bin/false
 ```
 帳號用途為分享磁碟，所以應該不需有登入 Shell 和操作 Shell 需求。
